@@ -3,6 +3,9 @@ import { SafeAreaView, View, Text, TextInput, TouchableOpacity, ScrollView, Styl
 import { Audio } from 'expo-av';
 import * as FileSystem from 'expo-file-system';
 import { initializeApp, getApps, getApp } from 'firebase/app';
+import Constants from "expo-constants";
+
+const { huggingface_token } = Constants.expoConfig.extra;
 
 // Firebase config
 const firebaseConfig = {
@@ -19,7 +22,7 @@ const app = getApps().length ? getApp() : initializeApp(firebaseConfig);
 
 // HuggingFace API info
 const HUGGINGFACE_CHAT_API_URL = 'https://router.huggingface.co/together/v1/chat/completions';
-const HUGGINGFACE_API_TOKEN = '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';
+const HUGGINGFACE_API_TOKEN = huggingface_token;
 
 export default function BongoChat() {
   const [messages, setMessages] = useState([

@@ -3,6 +3,7 @@ import React, { useContext, useState,useEffect  } from 'react';
 import Providers from './src/context';
 import * as Notifications from 'expo-notifications';
 
+require('dotenv').config();
 export default function App() {
   useEffect(() => {
     Notifications.setNotificationHandler({
