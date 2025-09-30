@@ -35,8 +35,8 @@ Follow these steps to set up Smart Shop on your local machine:
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/your-username/smart-shop.git
-cd smart-shop
+git clone https://github.com/franklinmutegi/smartkiosk.git
+cd smartkiosk
 ```
 ### 2. Install dependencies
 
@@ -70,7 +70,7 @@ GOOGLE_APPLICATION_CREDENTIALS=./credentials.json
 ```
 ---
 ## Usage
-Smart Shop is designed to simplify business operations for small shops.  
+Smart Shop is designed to simplify business operations for small businesses.  
 
 **Real use cases:**
 
