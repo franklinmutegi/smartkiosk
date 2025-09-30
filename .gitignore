@@ -31,7 +31,7 @@ yarn-error.*
 
 # local env files
 .env*.local
-translink-6054a-firebase-adminsdk-qxbb9-b27badb139.js
+translink-6054a-firebase-adminsdk-qxbb9-b27badb139.json
 
 # typescript
 *.tsbuildinfo
