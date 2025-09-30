@@ -1,0 +1,2 @@
+# smartkiosk
+Retail Management App

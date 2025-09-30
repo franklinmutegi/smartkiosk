@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "272437238538",
+    "project_id": "gifted-chat-71e5b",
+    "storage_bucket": "gifted-chat-71e5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272437238538:android:f6fd7c5bf791c56d4a78f3",
+        "android_client_info": {
+          "package_name": "com.fergisoft.giftedchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8vYy9ygn3qLyfN4OIZjXma01W3Y0Pmjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272437238538:android:2f08b9dafc8c54fc4a78f3",
+        "android_client_info": {
+          "package_name": "com.fergisoft.mapchatnotification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8vYy9ygn3qLyfN4OIZjXma01W3Y0Pmjc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
